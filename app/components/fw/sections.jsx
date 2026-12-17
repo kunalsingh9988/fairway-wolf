@@ -62,13 +62,13 @@ export function Hero() {
   return (
     <section className="hero" aria-label="Fairway Wolf Energy">
       <picture className="scene">
-        <source media="(max-width:740px)" srcSet="/design/energy-portrait.webp" />
+        <source media="(max-width:740px)" srcSet="/design/hero-wolf-portrait.webp" />
         <img
-          src="/design/energy-course.webp"
+          src="/design/hero-wolf.webp"
           fetchPriority="high"
-          alt="Fairway Wolf cranberry Energy tin beside a golf ball and lime tee at sunrise"
-          width="1860"
-          height="846"
+          alt="A wolf watching over a misty fairway green at first light"
+          width="2048"
+          height="930"
         />
       </picture>
       <div className="wrap">
@@ -92,8 +92,8 @@ export function Hero() {
             first tee to the final putt.*
           </p>
           <div className="actions">
-            <a className="btn" href="/energy-strips" id="primary">
-              Shop Energy Strips <Icon name="arrow" />
+            <a className="btn" href="/shop" id="primary">
+              Explore the Full Range <Icon name="arrow" />
             </a>
             <button className="watch" data-open="demo">
               <span>
