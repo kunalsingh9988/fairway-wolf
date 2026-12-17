@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowIcon } from "../components/Icons";
+import { ArrowIcon } from "../../components/Icons";
 
 export const metadata = { title: "HSA/FSA — Fairway Wolf" };
 

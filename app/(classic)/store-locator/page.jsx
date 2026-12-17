@@ -1,4 +1,4 @@
-import { BIcon } from "../components/Icons";
+import { BIcon } from "../../components/Icons";
 
 export const metadata = { title: "Store Locator — Fairway Wolf" };
 

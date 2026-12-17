@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { reviews, products } from "@/lib/products";
-import { Stars, Avatar, VerifiedIcon, ArrowIcon } from "../components/Icons";
+import { Stars, Avatar, VerifiedIcon, ArrowIcon } from "../../components/Icons";
 
 export const metadata = { title: "Reviews — Fairway Wolf" };
 

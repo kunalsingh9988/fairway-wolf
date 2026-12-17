@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { products, productOrder } from "@/lib/products";
-import Gallery from "../../components/Gallery";
-import BuyBox from "../../components/BuyBox";
-import ProductBox from "../../components/ProductBox";
+import Gallery from "../../../components/Gallery";
+import BuyBox from "../../../components/BuyBox";
+import ProductBox from "../../../components/ProductBox";
 import {
   Stars, ArrowIcon, BIcon, UgcArt, IngArt, BadgeRing,
   StripLayers, Mascot, VerifiedIcon, PlayIcon,
-} from "../../components/Icons";
+} from "../../../components/Icons";
 
 export function generateStaticParams() {
   return productOrder.map((slug) => ({ slug }));

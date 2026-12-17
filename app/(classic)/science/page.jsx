@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowIcon, BIcon, CheckCirc, StripLayers, BadgeRing, Mascot } from "../components/Icons";
+import { ArrowIcon, BIcon, CheckCirc, StripLayers, BadgeRing, Mascot } from "../../components/Icons";
 
 export const metadata = { title: "The Science — Fairway Wolf" };
 

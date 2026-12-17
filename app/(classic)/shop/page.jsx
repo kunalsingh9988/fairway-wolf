@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { products, productOrder } from "@/lib/products";
-import ProductBox from "../components/ProductBox";
-import { Stars, ArrowIcon, BIcon } from "../components/Icons";
+import ProductBox from "../../components/ProductBox";
+import { Stars, ArrowIcon, BIcon } from "../../components/Icons";
 
 export const metadata = { title: "Shop Fairway Wolf — Energy, Focus, Recovery & Sleep Oral Strips" };
 
