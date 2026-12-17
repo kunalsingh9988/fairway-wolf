@@ -1,15 +1,15 @@
-# Fairy Wolf
+# Fairway Wolf
 
-A direct-to-consumer oral wellness strips storefront — a structural study/replica of the nustrips.com experience, fully rebranded as **Fairy Wolf** with original colors, copy, and products.
+A direct-to-consumer oral wellness strips storefront — a structural study/replica of the nustrips.com experience, fully rebranded as **Fairway Wolf** ("Real Golf. Real Life.") with its own dark-forest + mint palette, copy, and golf-themed products.
 
 Built with [Next.js](https://nextjs.org) (App Router). All artwork is hand-built inline SVG — no external image assets.
 
 ## Products
 
-- **Moonlit Sleep** — melatonin + L-theanine strips ("Your Wolf's Lullaby")
-- **Wild Energy** — caffeine + B12 strips
-- **Fae Essentials** — daily multivitamin strips
-- **Moonbeam Beauty** — biotin + folate strips
+- **First Tee Energy** — caffeine + L-theanine strips ("Your 6 AM Tee Shot")
+- **Fairway Focus** — L-theanine + rhodiola strips
+- **Back Nine Recovery** — electrolyte + magnesium strips
+- **19th Hole Sleep** — melatonin + valerian strips
 
 ## Pages
 

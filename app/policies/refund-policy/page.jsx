@@ -1,4 +1,4 @@
-export const metadata = { title: "Refund Policy — Fairy Wolf" };
+export const metadata = { title: "Refund Policy — Fairway Wolf" };
 
 export default function RefundPolicy() {
   return (
@@ -8,8 +8,8 @@ export default function RefundPolicy() {
         <p className="lede">60 days. No questions. No drama.</p>
         <h2>60-DAY MONEY-BACK GUARANTEE</h2>
         <p>
-          If Fairy Wolf strips don&apos;t work for you, email
-          {" "}<a href="mailto:hello@fairywolf.co" style={{ textDecoration: "underline" }}>hello@fairywolf.co</a>
+          If Fairway Wolf strips don&apos;t work for you, email
+          {" "}<a href="mailto:hello@fairwaywolf.co" style={{ textDecoration: "underline" }}>hello@fairwaywolf.co</a>
           {" "}within 60 days of delivery and we&apos;ll refund your first order in full.
           You don&apos;t even have to send the strips back.
         </p>
@@ -25,7 +25,7 @@ export default function RefundPolicy() {
           <li>Free gift items (they&apos;re gifts — keep them!)</li>
         </ul>
         <h2>HOW TO REQUEST</h2>
-        <p>Email hello@fairywolf.co with your order number. Refunds are processed within 5–10 business days to your original payment method.</p>
+        <p>Email hello@fairwaywolf.co with your order number. Refunds are processed within 5–10 business days to your original payment method.</p>
       </section>
     </main>
   );

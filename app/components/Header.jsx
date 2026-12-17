@@ -8,14 +8,16 @@ import { MenuIcon, CartIcon, CloseIcon, LogoGlyph, ArrowIcon } from "./Icons";
 import ProductBox from "./ProductBox";
 
 const TICKER = [
-  "FREE SHIPPING ON ALL ORDERS",
-  "5X FASTER ABSORPTION",
-  "DISSOLVES IN 30 SECONDS",
-  "OVER 2M STRIPS SOLD",
-  "FREE SHIPPING ON ALL ORDERS",
-  "5X FASTER ABSORPTION",
-  "DISSOLVES IN 30 SECONDS",
-  "OVER 2M STRIPS SOLD",
+  "FOR GOLF DAYS AND DAYS OFF",
+  "JOIN THE PACK FOR PRODUCT UPDATES",
+  "REAL GOLF. REAL LIFE.",
+  "POCKET-SIZED SUPPLEMENTS",
+  "EXPLORE THE FAIRWAY WOLF LINEUP",
+  "FOR GOLF DAYS AND DAYS OFF",
+  "JOIN THE PACK FOR PRODUCT UPDATES",
+  "REAL GOLF. REAL LIFE.",
+  "POCKET-SIZED SUPPLEMENTS",
+  "EXPLORE THE FAIRWAY WOLF LINEUP",
 ];
 
 export default function Header() {
@@ -23,6 +25,7 @@ export default function Header() {
   const [cart, setCart] = useState(false);
   const [items, setItems] = useState([]);
   const [scrolled, setScrolled] = useState(false);
+  const [paused, setPaused] = useState(false);
   const pathname = usePathname();
   const overHero = pathname === "/";
 
@@ -65,7 +68,7 @@ export default function Header() {
     <>
       <div className={`topzone ${scrolled ? "scrolled" : ""}`}>
         <div className="marquee" aria-hidden="true">
-          <div className="marquee__track">
+          <div className="marquee__track" style={paused ? { animationPlayState: "paused" } : undefined}>
             {[0, 1].map((k) => (
               <div className="marquee__set" key={k}>
                 {TICKER.map((t, i) => (
@@ -76,22 +79,40 @@ export default function Header() {
               </div>
             ))}
           </div>
+          <button className="marquee__pause" aria-label={paused ? "Play announcements" : "Pause announcements"} onClick={() => setPaused(!paused)}>
+            {paused ? (
+              <svg viewBox="0 0 12 12" fill="currentColor"><path d="M2 1l9 5-9 5z" /></svg>
+            ) : (
+              <svg viewBox="0 0 12 12" fill="currentColor"><rect x="1" y="1" width="3.6" height="10" rx="1" /><rect x="7.4" y="1" width="3.6" height="10" rx="1" /></svg>
+            )}
+          </button>
         </div>
 
         <header className={`header ${solid ? "header--solid" : ""}`}>
-        <button className="header__btn" aria-label="Open menu" onClick={() => setMenu(true)}>
-          <MenuIcon />
-        </button>
-        <Link href="/" className="header__logo" aria-label="Fairy Wolf home">
+        <div className="header__side">
+          <button className="header__btn" aria-label="Open menu" onClick={() => setMenu(true)}>
+            <MenuIcon />
+          </button>
+          <nav className="header__links">
+            <Link href="/">Home</Link>
+            <Link href="/shop">Catalog</Link>
+            <a href="mailto:hello@fairwaywolf.co">Contact</a>
+          </nav>
+        </div>
+        <Link href="/" className="header__logo" aria-label="Fairway Wolf home">
           <LogoGlyph />
-          FairyWolf<span className="reg">®</span>
+          <span>FAIRWAY WOLF<span className="reg">®</span></span>
         </Link>
-        <button className="header__btn" aria-label="Open cart" onClick={() => setCart(true)} style={{ position: "relative" }}>
-          <CartIcon />
-          {count > 0 && (
+        <div className="header__side">
+          <Link href="/account" className="header__btn" aria-label="Account" style={{ padding: "0 6px" }}>
+            <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="8" r="4" /><path d="M4.5 20.5c1.4-4 4.2-6 7.5-6s6.1 2 7.5 6" /></svg>
+          </Link>
+          <button className="header__btn" aria-label="Open cart" onClick={() => setCart(true)} style={{ position: "relative" }}>
+            <CartIcon />
+            {count > 0 && (
             <span
               style={{
-                position: "absolute", top: 12, right: 8, background: "var(--gold)", color: "var(--ink)",
+                position: "absolute", top: 12, right: 8, background: "var(--mint)", color: "var(--ink)",
                 fontSize: 10, fontWeight: 900, borderRadius: 999, minWidth: 17, height: 17,
                 display: "grid", placeItems: "center", border: "1.5px solid var(--ink)",
               }}
@@ -99,7 +120,8 @@ export default function Header() {
               {count}
             </span>
           )}
-        </button>
+          </button>
+        </div>
       </header>
       </div>
 
@@ -112,8 +134,8 @@ export default function Header() {
               <CloseIcon />
             </button>
             <Link href="/" className="header__logo" style={{ color: "var(--white)" }}>
-              <LogoGlyph color="#a875ff" />
-              FairyWolf<span className="reg">®</span>
+              <LogoGlyph color="#6EE7B7" />
+              <span>FAIRWAY WOLF<span className="reg">®</span></span>
             </Link>
             <button className="header__btn" aria-label="Open cart" onClick={() => { setMenu(false); setCart(true); }}>
               <CartIcon />
@@ -148,7 +170,7 @@ export default function Header() {
             <div className="menu-foot__row">
               <Link href="/store-locator">STORE LOCATOR</Link>
               <span>·</span>
-              <a href="mailto:hello@fairywolf.co">CONTACT</a>
+              <a href="mailto:hello@fairwaywolf.co">CONTACT</a>
             </div>
             <Link href="/shop" className="btn btn--block" onClick={() => setMenu(false)}>
               GET 50% OFF FIRST BOX <ArrowIcon />
@@ -166,7 +188,7 @@ export default function Header() {
               <CloseIcon />
             </button>
             <span className="header__logo" style={{ color: "var(--ink)" }}>
-              Your Den {count > 0 && `(${count})`}
+              Your Bag {count > 0 && `(${count})`}
             </span>
             <span />
           </div>
@@ -174,11 +196,11 @@ export default function Header() {
             {items.length === 0 ? (
               <div className="cart__empty">
                 <p style={{ fontFamily: "var(--font-serif)", fontStyle: "italic", fontSize: 22, color: "var(--ink)" }}>
-                  Your den is empty.
+                  Your bag is empty.
                 </p>
-                <p style={{ marginTop: 8 }}>Time to stock up on magic.</p>
+                <p style={{ marginTop: 8 }}>Time to stock up for the round.</p>
                 <Link href="/shop" className="btn btn--sm" style={{ marginTop: 22 }} onClick={() => setCart(false)}>
-                  SHOP FAIRY WOLF
+                  SHOP FAIRWAY WOLF
                 </Link>
               </div>
             ) : (

@@ -1,4 +1,4 @@
-export const metadata = { title: "Privacy Policy — Fairy Wolf" };
+export const metadata = { title: "Privacy Policy — Fairway Wolf" };
 
 export default function Privacy() {
   return (
@@ -23,7 +23,7 @@ export default function Privacy() {
         <h2>YOUR RIGHTS</h2>
         <p>
           Request access, correction or deletion of your data anytime at
-          {" "}<a href="mailto:privacy@fairywolf.co" style={{ textDecoration: "underline" }}>privacy@fairywolf.co</a>.
+          {" "}<a href="mailto:privacy@fairwaywolf.co" style={{ textDecoration: "underline" }}>privacy@fairwaywolf.co</a>.
         </p>
         <h2>COOKIES</h2>
         <p>We use essential cookies for cart and session state, plus optional analytics cookies you can decline.</p>

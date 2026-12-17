@@ -3,15 +3,15 @@ import { products, productOrder } from "@/lib/products";
 import ProductBox from "../components/ProductBox";
 import { Stars, ArrowIcon, KitArt, BIcon } from "../components/Icons";
 
-export const metadata = { title: "Shop Fairy Wolf — Sleep, Energy, Beauty & Essentials Oral Strips" };
+export const metadata = { title: "Shop Fairway Wolf — Energy, Focus, Recovery & Sleep Oral Strips" };
 
 export default function Shop() {
   return (
     <main>
       <section className="shophero">
-        <p className="eyebrow" style={{ color: "var(--pixie-deep)" }}>YOUR WILD SIDEKICKS</p>
-        <h1 className="h-big">BETTER DAYS,<br />ONE STRIP AT A TIME.</h1>
-        <span className="serif-i">Four delicious flavors of feeling good.</span>
+        <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>THE FAIRWAY WOLF LINEUP</p>
+        <h1 className="h-big">BETTER ROUNDS,<br />ONE STRIP AT A TIME.</h1>
+        <span className="serif-i">Four flavors of feeling good — on and off the course.</span>
         <div style={{ marginTop: 26 }}>
           <Link href="#kit" className="btn">GET THEM ALL <ArrowIcon /></Link>
         </div>
@@ -50,15 +50,15 @@ export default function Shop() {
       <section className="section bundle" id="kit">
         <div className="bundle__grid">
           <div>
-            <p className="eyebrow" style={{ color: "var(--pixie-deep)" }}>SIMPLIFY YOUR RITUAL</p>
-            <h2 className="h-big h-display" style={{ marginTop: 14 }}>YOUR COMEBACK<br />STARTS NOW.</h2>
+            <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>SIMPLIFY YOUR ROUND</p>
+            <h2 className="h-big h-display" style={{ marginTop: 14 }}>EVERY ROUND.<br />COVERED.</h2>
             <p className="lede" style={{ marginTop: 14 }}>
-              20+ vitamins and supplements. For better sleep, all-day energy, and a healthy mind &amp; body.<sup>†</sup>
+              Tee-off energy, mid-round focus and recovery, deep sleep for the early tee. One kit for the whole loop.<sup>†</sup>
             </p>
             <div className="bundle__list">
-              <div className="bundle__item"><BIcon.moon /><div><b>30× MOONLIT SLEEP STRIPS</b><p>Fall asleep faster, stay asleep, wake up clear.</p></div></div>
-              <div className="bundle__item"><BIcon.bolt /><div><b>30× WILD ENERGY STRIPS</b><p>A clean all-day lift with zero crash.</p></div></div>
-              <div className="bundle__item"><BIcon.leaf /><div><b>30× FAE ESSENTIALS STRIPS</b><p>Like a screen protector, but for your mind &amp; body.</p></div></div>
+              <div className="bundle__item"><BIcon.bolt /><div><b>30× FIRST TEE ENERGY STRIPS</b><p>A clean all-round lift with zero crash.</p></div></div>
+              <div className="bundle__item"><BIcon.target /><div><b>30× FAIRWAY FOCUS STRIPS</b><p>Steady nerves and sharp reads, minus the jitters.</p></div></div>
+              <div className="bundle__item"><BIcon.moon /><div><b>30× 19TH HOLE SLEEP STRIPS</b><p>Fall asleep faster, stay asleep, wake up clear.</p></div></div>
             </div>
             <div className="bundle__price">
               <span className="bundle__now">$59.97</span>
@@ -67,7 +67,7 @@ export default function Shop() {
               <span className="bundle__off">50% OFF</span>
             </div>
             <p className="bundle__then">Then $79.98/mo · PLUS Free Membership Gifts each month!</p>
-            <Link href="/products/moonlit-sleep-in-a-strip" className="btn">GET THE STACK <ArrowIcon /></Link>
+            <Link href="/products/first-tee-energy-in-a-strip" className="btn">GET THE STACK <ArrowIcon /></Link>
             <div className="bundle__perks"><span>FREE SHIPPING</span><span>60-DAY GUARANTEE</span><span>CANCEL ANYTIME</span></div>
           </div>
           <div className="bundle__art"><KitArt /></div>

@@ -18,9 +18,9 @@ const archivo = Archivo({
 });
 
 export const metadata = {
-  title: "Fairy Wolf — Sleep Strips & Energy Strips — #1 Den-Tested Choice",
+  title: "Fairway Wolf — Pocket-Sized Supplements for Golfers",
   description:
-    "Fairy Wolf oral strips. No pills. No powders. No waiting. Melatonin sleep strips, clean energy strips, daily essentials & beauty — dissolved on your tongue in 30 seconds.",
+    "Fairway Wolf oral strips. No pills. No powders. No waiting. Energy, focus, recovery & sleep strips that dissolve on your tongue in 30 seconds — for golf days and days off.",
 };
 
 export default function RootLayout({ children }) {

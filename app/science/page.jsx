@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { ArrowIcon, BIcon, CheckCirc, StripLayers, BadgeRing, Mascot } from "../components/Icons";
 
-export const metadata = { title: "The Science — Fairy Wolf" };
+export const metadata = { title: "The Science — Fairway Wolf" };
 
 export default function Science() {
   return (
     <main>
       <section className="shophero">
-        <p className="eyebrow" style={{ color: "var(--pixie-deep)" }}>WHY FAIRY WOLF</p>
+        <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>WHY FAIRWAY WOLF</p>
         <h1 className="h-big">CLINICAL INGREDIENTS.<br />ADVANCED ABSORPTION.</h1>
         <span className="serif-i" style={{ maxWidth: 640 }}>
           Oral strips deliver nutrients directly through your oral mucosa — no digestion, no waste.
@@ -43,19 +43,19 @@ export default function Science() {
       <section className="pad-section" style={{ background: "var(--cream)" }}>
         <div className="feature">
           <div>
-            <p className="eyebrow" style={{ color: "var(--pixie-deep)" }}>PATENTED TECHNOLOGY</p>
+            <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>PATENTED TECHNOLOGY</p>
             <h2 className="f-serif" style={{ fontSize: "clamp(38px,6vw,62px)", marginTop: 12, color: "var(--ink)" }}>
               In a Strip™<br />Technology
             </h2>
-            <p style={{ marginTop: 16, fontSize: 16, lineHeight: 1.7, color: "#3d3358", maxWidth: 520 }}>
+            <p style={{ marginTop: 16, fontSize: 16, lineHeight: 1.7, color: "#2E4A3A", maxWidth: 520 }}>
               Each paper-thin strip contains only active nutrients — no fillers, binders, or
               added sugars — and delivers precise doses of clinically validated natural
               ingredients directly to your body.<sup>†</sup>
             </p>
             <div className="bigstats" style={{ color: "var(--ink)" }}>
-              <div><b style={{ color: "var(--pixie-deep)" }}>0.1mm</b><span>THIN AS A SPELL</span></div>
-              <div><b style={{ color: "var(--pixie-deep)" }}>~30s</b><span>FULL DISSOLVE TIME</span></div>
-              <div><b style={{ color: "var(--pixie-deep)" }}>100%</b><span>PRECISE DOSAGE</span></div>
+              <div><b style={{ color: "var(--mint-deep)" }}>0.1mm</b><span>THIN AS A SCORECARD</span></div>
+              <div><b style={{ color: "var(--mint-deep)" }}>~30s</b><span>FULL DISSOLVE TIME</span></div>
+              <div><b style={{ color: "var(--mint-deep)" }}>100%</b><span>PRECISE DOSAGE</span></div>
             </div>
           </div>
           <div className="feature__art" style={{ border: "2.5px solid var(--ink)" }}><StripLayers /></div>
@@ -76,7 +76,7 @@ export default function Science() {
             <li><CheckCirc size={20} /> 3RD PARTY LAB-TESTED BY EUROFINS</li>
             <li><CheckCirc size={20} /> 100% RECYCLABLE PACKAGING</li>
           </ul>
-          <div style={{ display: "flex", gap: 26, marginTop: 30, color: "var(--pixie)", justifyContent: "center" }}>
+          <div style={{ display: "flex", gap: 26, marginTop: 30, color: "var(--mint)", justifyContent: "center" }}>
             <BadgeRing label="US FDA" sub="REGISTERED MFG" />
             <BadgeRing label="GMP" sub="CERTIFIED" />
             <BadgeRing label="EUROFINS" sub="LAB TESTED" />
@@ -88,7 +88,7 @@ export default function Science() {
       <section className="pad-section center">
         <div style={{ maxWidth: 480, margin: "0 auto" }}><Mascot /></div>
         <h2 className="h-big h-display" style={{ marginTop: 40 }}>READY TO JOIN<br />THE PACK?</h2>
-        <Link href="/shop" className="btn" style={{ marginTop: 26 }}>SHOP FAIRY WOLF <ArrowIcon /></Link>
+        <Link href="/shop" className="btn" style={{ marginTop: 26 }}>SHOP FAIRWAY WOLF <ArrowIcon /></Link>
       </section>
     </main>
   );

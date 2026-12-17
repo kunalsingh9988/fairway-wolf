@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = products[slug];
-  return { title: `${p.name} In A Strip — Fairy Wolf` };
+  return { title: `${p.name} In A Strip — Fairway Wolf` };
 }
 
 const MINI_FAQ = [
@@ -30,13 +30,13 @@ const MINI_FAQ = [
 ];
 
 const PRESS = [
-  { logo: "Fae Times", quote: "“Like something out of a science fiction novel”" },
-  { logo: "THE DAILY HOWL", quote: "“An incredibly easy way to take nutritional supplements”" },
-  { logo: "MOON & CO.", quote: "“A revolution in nutrition technology”" },
+  { logo: "PAR & PINE", quote: "“Like something out of a science fiction novel”" },
+  { logo: "THE MULLIGAN", quote: "“An incredibly easy way to take supplements on the course”" },
+  { logo: "FAIRWAY TIMES", quote: "“A revolution in golf nutrition technology”" },
 ];
 
 const PDP_REVIEWS = [
-  { name: "William S", time: "6 hours ago", stars: 5, title: "Way better than chewable melatonin!", body: "I've been taking chewable melatonin for over 20 years and never got a full night sleep like I do with Fairy Wolf! Fall asleep quicker and wake up well rested!", variant: "90 day supply" },
+  { name: "William S", time: "6 hours ago", stars: 5, title: "Way better than chewable melatonin!", body: "I've been taking chewable melatonin for over 20 years and never got a full night sleep like I do with Fairway Wolf! Fall asleep quicker and wake up well rested!", variant: "90 day supply" },
   { name: "Deborah A", time: "16 hours ago", stars: 4, title: "Great product my husband...", body: "Great product my husband and I both use it and it really helps us sleep", variant: "30 day supply" },
   { name: "Theresa E", time: "2 days ago", stars: 5, title: "They gave me a good sleep", body: "They made me relax and fall asleep very quickly", variant: "30 day supply" },
 ];
@@ -54,7 +54,7 @@ export default async function ProductPage({ params }) {
         <div className="pdp__badge clinBadge clinBadge--card">
           <span className="f-anton" style={{ fontSize: 34, color: "var(--p-bg)" }}>#1</span>
           <Laurel />
-          <p><b>2,400+</b> clinicians share Fairy Wolf on <b>FrontrowMD.</b> <u>Learn more</u></p>
+          <p><b>2,400+</b> golf pros &amp; clinicians share Fairway Wolf on <b>FrontrowMD.</b> <u>Learn more</u></p>
         </div>
         <div className="pdp__grid">
           <Gallery product={p} />
@@ -105,7 +105,7 @@ export default async function ProductPage({ params }) {
       </section>
 
       {/* ---------- patent marquee ---------- */}
-      <div className="marquee marquee--violet" style={{ background: p.bg }}>
+      <div className="marquee marquee--forest" style={{ background: p.bg }}>
         <div className="marquee__track">
           {[0, 1].map((k) => (
             <div className="marquee__set" key={k}>
@@ -136,7 +136,7 @@ export default async function ProductPage({ params }) {
           </div>
           <div className="clinBadge" style={{ margin: "0 auto", maxWidth: 420 }}>
             <Laurel />
-            <p><b>2,400+ clinicians</b> share Fairy Wolf on <b>FrontrowMD</b> without compensation. <u>Learn more</u></p>
+            <p><b>2,400+ golf pros &amp; clinicians</b> share Fairway Wolf on <b>FrontrowMD</b> without compensation. <u>Learn more</u></p>
           </div>
         </div>
       </section>
@@ -175,7 +175,7 @@ export default async function ProductPage({ params }) {
         <div className="center" style={{ maxWidth: 720, margin: "0 auto" }}>
           <h2 className="serifh" style={{ color: p.accentDark }}>Supplements You Can Trust</h2>
           <p style={{ marginTop: 14, fontSize: 16, fontWeight: 600, lineHeight: 1.6 }}>
-            Fairy Wolf products are safe, clean and packed with the natural key
+            Fairway Wolf products are safe, clean and packed with the natural key
             ingredients your body needs.
           </p>
         </div>
@@ -186,7 +186,7 @@ export default async function ProductPage({ params }) {
         </div>
         <div style={{ marginTop: 60 }}>
           <div className="facts">
-            <h4>Fairy Wolf {p.short}</h4>
+            <h4>Fairway Wolf {p.short}</h4>
             <h4>Supplement Facts</h4>
             <p className="facts__serv">Serving Size: 1 Strip<br />Serving Per Container: 30</p>
             <table>
@@ -225,7 +225,7 @@ export default async function ProductPage({ params }) {
             <thead>
               <tr>
                 <th></th>
-                <th className="brand">FairyWolf</th>
+                <th className="brand">FairwayWolf</th>
                 <th>Gummies</th>
                 <th>Pills</th>
               </tr>
@@ -246,8 +246,8 @@ export default async function ProductPage({ params }) {
 
       {/* ---------- newsletter ---------- */}
       <section className="white-zone pad-section news">
-        <p style={{ fontWeight: 600 }}>Over 2,000,000 Fairy Wolf strips sold</p>
-        <h2 style={{ color: p.accentDark, marginTop: 10 }}>Join 60,000+ Wild Ones</h2>
+        <p style={{ fontWeight: 600 }}>Over 2,000,000 Fairway Wolf strips sold</p>
+        <h2 style={{ color: p.accentDark, marginTop: 10 }}>Join 60,000+ Golfers</h2>
         <p style={{ marginTop: 8 }}>Subscribe for your discount + exclusive offers.</p>
         <div className="news__form">
           <input type="email" placeholder="your@email.com" aria-label="Email" />
@@ -257,13 +257,13 @@ export default async function ProductPage({ params }) {
 
       {/* ---------- manifesto ---------- */}
       <section className="pad-section manifesto" style={{ background: p.bg, color: "#fff" }}>
-        <p className="serif-i">Designed to Roam</p>
+        <p className="serif-i">Built for the Bag</p>
         <h2 className="h-big">
-          AGAINST SUPPLEMENTS THAT OVERPROMISE AND UNDERDELIVER. AGAINST &ldquo;HEALTH&rdquo;
-          IN PLASTIC-BOTTLES THAT HARM THE PLANET. AGAINST A STERILE AND BORING
-          WELLNESS INDUSTRY.
+          AGAINST SUPPLEMENTS THAT OVERPROMISE AND UNDERDELIVER. AGAINST &ldquo;PERFORMANCE&rdquo;
+          DRINKS LOADED WITH SUGAR. AGAINST A GOLF AISLE THAT FORGOT THE
+          REST OF YOUR DAY.
         </h2>
-        <p className="serif-i">Join Us in the<br />Wellness Revolution.</p>
+        <p className="serif-i">Join the Pack.<br />Play the Long Game.</p>
       </section>
 
       {/* ---------- strip tech ---------- */}
@@ -408,7 +408,7 @@ export default async function ProductPage({ params }) {
                 <b className="f-anton" style={{ fontSize: 17, marginTop: 10, textTransform: "uppercase", color: o.accentDark }}>
                   {o.name}
                 </b>
-                <span style={{ fontSize: 13, color: "#443a63" }}>FROM {o.priceFrom}</span>
+                <span style={{ fontSize: 13, color: "#2E4A3A" }}>FROM {o.priceFrom}</span>
               </Link>
             );
           })}
@@ -421,7 +421,7 @@ export default async function ProductPage({ params }) {
 function miniFaqAnswer(q) {
   switch (q) {
     case "IS THIS A JOKE?":
-      return "No — the only joke is how long you spent swallowing pills. Fairy Wolf strips are real, patented oral film technology used in medicine for decades.";
+      return "No — the only joke is how long you spent swallowing pills. Fairway Wolf strips are real, patented oral film technology used in medicine for decades.";
     case "ARE STRIPS BETTER THAN PILLS?":
       return "Strips absorb through your oral mucosa straight into the bloodstream — up to 5x faster than pills or gummies that have to survive digestion.";
     case "HOW DO THEY WORK?":
@@ -441,34 +441,34 @@ const CheckMark = () => (
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.4" strokeLinecap="round"><circle cx="12" cy="12" r="10" /><path d="M7.5 12.5l3 3 6-7" /></svg>
 );
 const XMark = () => (
-  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b9b0d4" strokeWidth="2.2" strokeLinecap="round"><circle cx="12" cy="12" r="10" /><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" /></svg>
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9DBBA8" strokeWidth="2.2" strokeLinecap="round"><circle cx="12" cy="12" r="10" /><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" /></svg>
 );
 
 function MoonScene({ box }) {
   return (
     <svg viewBox="0 0 520 420" aria-hidden="true">
-      <rect width="520" height="420" fill="#221445" rx="0" />
-      <circle cx="400" cy="100" r="62" fill="#e9ddff" />
-      <circle cx="384" cy="86" r="9" fill="#d3c1f7" /><circle cx="414" cy="116" r="6" fill="#d3c1f7" />
+      <rect width="520" height="420" fill="#0D2115" rx="0" />
+      <circle cx="400" cy="100" r="62" fill="#DFF7EA" />
+      <circle cx="384" cy="86" r="9" fill="#B9EBD0" /><circle cx="414" cy="116" r="6" fill="#B9EBD0" />
       {[...Array(12)].map((_, i) => (
         <circle key={i} cx={30 + i * 40} cy={40 + (i % 4) * 24} r="1.8" fill="#fff" opacity=".8" />
       ))}
-      <path d="M0 340 L120 250 L240 320 L380 240 L520 330 L520 420 L0 420Z" fill="#160c33" />
+      <path d="M0 340 L120 250 L240 320 L380 240 L520 330 L520 420 L0 420Z" fill="#0A1C12" />
       {/* plants/nutrients */}
       {[80, 160, 260, 340, 440].map((x, i) => (
         <g key={i} stroke="#7fae6b" strokeWidth="5" fill="none" strokeLinecap="round">
           <path d={`M${x} 400 q0 -${44 + (i % 3) * 18} ${i % 2 ? 18 : -18} -${58 + (i % 3) * 18}`} />
         </g>
       ))}
-      <circle cx="70" cy="330" r="14" fill="#ffd66b" />
-      <circle cx="350" cy="315" r="10" fill="#f0b6ec" />
+      <circle cx="70" cy="330" r="14" fill="#6EE7B7" />
+      <circle cx="350" cy="315" r="10" fill="#A8EAD4" />
       <g transform="translate(180,60)">
         <path d="M9 7 L23 18 L41 18 L55 7 L59 33 L32 60 L5 33 Z" fill={box} transform="scale(1.4) translate(4,4)" />
         <path d="M34 42 L45 46 L34 50Z" fill="#fff" transform="translate(8,4)" />
         <path d="M74 42 L63 46 L74 50Z" fill="#fff" transform="translate(-8,4)" />
         <path d="M54 73 L47 63 L61 63Z" fill="#fff" transform="translate(0,4)" />
       </g>
-      <path d="M250 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#ffd66b" />
+      <path d="M250 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#6EE7B7" />
     </svg>
   );
 }

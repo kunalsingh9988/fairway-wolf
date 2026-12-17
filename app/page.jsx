@@ -15,19 +15,19 @@ export default function Home() {
         <div className="hero__art"><HeroArt /></div>
         <div className="hero__content">
           <p className="hero__stars">
-            <Stars /> OVER 2 MILLION STRIPS SOLD
+            <Stars /> REAL GOLF. REAL LIFE.
           </p>
-          <h1 className="h-big">THIS IS WELLNESS,<br />UNLEASHED.</h1>
-          <p className="hero__sub serif-i">No pills. No powders. No waiting.</p>
-          <Link href="/shop" className="btn">SHOP FAIRY WOLF <ArrowIcon /></Link>
-          <div className="hero__badges">
-            <span><BIcon.clock /> 5x Faster</span>
-            <span><BIcon.pack /> 10x Portable</span>
-            <span><BIcon.leaf /> 100% Clean</span>
+          <h1 className="h-big">POCKET-SIZED<br />SUPPLEMENTS<br />FOR GOLFERS.</h1>
+          <p className="hero__sub serif-i">Simple formats that fit your golf bag — and the rest of your day.</p>
+          <div className="hero__checks">
+            <span><CheckCirc size={15} /> For golf days and days off</span>
+            <span><CheckCirc size={15} /> Easy to carry</span>
+            <span><CheckCirc size={15} /> Ingredients on each label</span>
           </div>
+          <Link href="/products/first-tee-energy-in-a-strip" className="btn">EXPLORE ENERGY <ArrowIcon /></Link>
           <button className="clinBadge">
             <Laurel />
-            <p><b>2,400+ clinicians</b> share Fairy Wolf on <b>FrontrowMD</b> without compensation.</p>
+            <p><b>2,400+ golf pros &amp; clinicians</b> share Fairway Wolf on <b>FrontrowMD</b> without compensation.</p>
           </button>
           <div style={{ position: "relative", width: "min(1060px, 100%)", marginTop: 8 }}>
             <div
@@ -92,8 +92,8 @@ export default function Home() {
 
       {/* ================= PRESS QUOTE ================= */}
       <figure className="press">
-        <blockquote>&ldquo;Straight out of a sci-fi novel.&rdquo;</blockquote>
-        <figcaption>Fae Times</figcaption>
+        <blockquote>&ldquo;The easiest supplement ritual in golf.&rdquo;</blockquote>
+        <figcaption>Par &amp; Pine</figcaption>
       </figure>
 
       {/* ================= WOLF BAND ================= */}
@@ -102,10 +102,10 @@ export default function Home() {
       {/* ================= PRODUCT CARDS ================= */}
       <section className="section" style={{ paddingBottom: 0 }}>
         <div className="section__head">
-          <p className="eyebrow" style={{ color: "var(--pixie-deep)" }}>YOUR WILD SIDEKICKS</p>
+          <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>THE FAIRWAY WOLF LINEUP</p>
           <h2 className="h-big h-display">HIGH PERFORMANCE.<br />LOW DRAMA.</h2>
-          <p className="serif-i" style={{ fontSize: 20, color: "#443a63" }}>
-            Say goodbye to powders, pills and gummies.
+          <p className="serif-i" style={{ fontSize: 20, color: "#2E4A3A" }}>
+            Say goodbye to powders, pills and sports-drink sugar.
           </p>
         </div>
       </section>
@@ -140,10 +140,10 @@ export default function Home() {
         })}
       </div>
 
-      {/* ================= WHY FAIRY WOLF ================= */}
+      {/* ================= WHY FAIRWAY WOLF ================= */}
       <section className="section">
         <div className="section__head">
-          <p className="eyebrow" style={{ color: "var(--pixie-deep)" }}>WHY FAIRY WOLF</p>
+          <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>WHY FAIRWAY WOLF</p>
           <h2 className="h-big h-display">CLINICAL INGREDIENTS.<br />ADVANCED ABSORPTION.</h2>
           <p className="lede">
             Oral strips deliver nutrients directly through your oral mucosa — no digestion, no waste.
@@ -187,7 +187,7 @@ export default function Home() {
       </section>
 
       {/* ================= CLEAN MARQUEE ================= */}
-      <div className="marquee marquee--violet" aria-hidden="true">
+      <div className="marquee marquee--forest" aria-hidden="true">
         <div className="marquee__track">
           {[0, 1].map((k) => (
             <div className="marquee__set" key={k}>
@@ -227,9 +227,9 @@ export default function Home() {
       {/* ================= REVIEWS ================= */}
       <section className="section" style={{ paddingBottom: 40 }}>
         <div className="section__head">
-          <p className="eyebrow" style={{ color: "var(--pixie-deep)" }}>THE PACK HAS SPOKEN</p>
+          <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>THE PACK HAS SPOKEN</p>
           <h2 className="h-big h-display">OVER 10,000<br />VERIFIED REVIEWS.</h2>
-          <p className="serif-i" style={{ fontSize: 20, color: "#443a63" }}>
+          <p className="serif-i" style={{ fontSize: 20, color: "#2E4A3A" }}>
             Don&apos;t take our word for it. Take theirs.
           </p>
         </div>
@@ -271,11 +271,11 @@ export default function Home() {
       <section className="retail">
         <p className="retail__label">NOW ROAMING AT</p>
         <div className="retail__row">
-          <span className="retail__logo">APOTHECARY &amp; CO.</span>
-          <span className="retail__logo">URBAN SPELL</span>
-          <span className="retail__logo">iHOWL</span>
-          <span className="retail__logo">GLOWMART</span>
-          <span className="retail__logo">7-MOONS</span>
+          <span className="retail__logo">CLUBHOUSE PRO SHOPS</span>
+          <span className="retail__logo">GREEN &amp; GRAIN</span>
+          <span className="retail__logo">TEEBOX SUPPLY</span>
+          <span className="retail__logo">PAR FIVE MARKET</span>
+          <span className="retail__logo">19TH HOLE GOODS</span>
         </div>
         <Link href="/store-locator" className="btn btn--white btn--sm">FIND US IN-STORE <ArrowIcon width={15} /></Link>
       </section>
@@ -284,26 +284,26 @@ export default function Home() {
       <section className="section bundle">
         <div className="bundle__grid">
           <div>
-            <p className="eyebrow" style={{ color: "var(--pixie-deep)" }}>SIMPLIFY YOUR RITUAL</p>
+            <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>SIMPLIFY YOUR ROUND</p>
             <h2 className="h-big h-display" style={{ marginTop: 14 }}>
-              YOUR COMEBACK<br />STARTS NOW.
+              EVERY ROUND.<br />COVERED.
             </h2>
             <p className="lede" style={{ marginTop: 14 }}>
-              20+ vitamins and supplements. For better sleep, all-day energy, and a healthy
-              mind &amp; body.<sup>†</sup>
+              Tee-off energy, mid-round focus and recovery, deep sleep for the early tee.
+              One kit for the whole loop.<sup>†</sup>
             </p>
             <div className="bundle__list">
               <div className="bundle__item">
-                <BIcon.moon />
-                <div><b>30× MOONLIT SLEEP STRIPS</b><p>Fall asleep faster, stay asleep, wake up clear.</p></div>
-              </div>
-              <div className="bundle__item">
                 <BIcon.bolt />
-                <div><b>30× WILD ENERGY STRIPS</b><p>A clean all-day lift with zero crash.</p></div>
+                <div><b>30× FIRST TEE ENERGY STRIPS</b><p>A clean all-round lift with zero crash.</p></div>
               </div>
               <div className="bundle__item">
-                <BIcon.leaf />
-                <div><b>30× FAE ESSENTIALS STRIPS</b><p>Like a screen protector, but for your mind &amp; body.</p></div>
+                <BIcon.target />
+                <div><b>30× FAIRWAY FOCUS STRIPS</b><p>Steady nerves and sharp reads, minus the jitters.</p></div>
+              </div>
+              <div className="bundle__item">
+                <BIcon.moon />
+                <div><b>30× 19TH HOLE SLEEP STRIPS</b><p>Fall asleep faster, stay asleep, wake up clear.</p></div>
               </div>
             </div>
             <div className="bundle__price">
@@ -325,16 +325,16 @@ export default function Home() {
       {/* ================= STORY ================= */}
       <section className="story">
         <div className="story__word" style={{ display: "inline-flex", alignItems: "center", gap: 14 }}>
-          <LogoGlyph color="#e9ddff" />
-          FairyWolf
+          <LogoGlyph color="#DFF7EA" />
+          FairwayWolf
         </div>
         <p className="eyebrow story__label">OUR STORY</p>
         <h2 className="h-big">
           AGAINST SUPPLEMENTS THAT OVERPROMISE AND UNDERDELIVER.
-          AGAINST &ldquo;HEALTH&rdquo; IN PLASTIC BOTTLES THAT HARM THE PLANET.
-          AGAINST A STERILE AND BORING WELLNESS INDUSTRY.
+          AGAINST &ldquo;PERFORMANCE&rdquo; DRINKS LOADED WITH SUGAR.
+          AGAINST A GOLF AISLE THAT FORGOT THE REST OF YOUR DAY.
         </h2>
-        <p className="serif-i">Join Us in the Wellness Revolution.</p>
+        <p className="serif-i">Join the Pack. Play the Long Game.</p>
       </section>
     </main>
   );
@@ -344,29 +344,29 @@ export default function Home() {
 function KitSealArt() {
   return (
     <svg viewBox="0 0 480 320" aria-hidden="true">
-      <rect width="480" height="320" fill="#221445" />
+      <rect width="480" height="320" fill="#0D2115" />
       {[...Array(14)].map((_, i) => (
-        <circle key={i} cx={24 + i * 34} cy={26 + (i % 4) * 16} r="1.7" fill="#a875ff" opacity=".6" />
+        <circle key={i} cx={24 + i * 34} cy={26 + (i % 4) * 16} r="1.7" fill="#6EE7B7" opacity=".6" />
       ))}
       {/* conveyor-ish pills being rejected */}
       <g opacity=".45">
-        <rect x="40" y="70" width="34" height="16" rx="8" fill="#8f86ad" transform="rotate(-18 57 78)" />
-        <rect x="60" y="120" width="34" height="16" rx="8" fill="#8f86ad" transform="rotate(24 77 128)" />
-        <rect x="36" y="180" width="34" height="16" rx="8" fill="#8f86ad" transform="rotate(-8 53 188)" />
+        <rect x="40" y="70" width="34" height="16" rx="8" fill="#5E7A69" transform="rotate(-18 57 78)" />
+        <rect x="60" y="120" width="34" height="16" rx="8" fill="#5E7A69" transform="rotate(24 77 128)" />
+        <rect x="36" y="180" width="34" height="16" rx="8" fill="#5E7A69" transform="rotate(-8 53 188)" />
       </g>
       {/* row of sealed pouches */}
       {[150, 235, 320].map((x, i) => (
         <g key={i} transform={`translate(${x},90) rotate(${(i - 1) * 7})`}>
-          <rect width="76" height="110" rx="7" fill="#e9ddff" stroke="#0d0620" strokeWidth="3" />
-          <path d="M0 12h76M0 20h76M0 96h76" stroke="#0d0620" strokeWidth="1.6" strokeDasharray="5 4" />
-          <path d="M38 44 l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#7c3fe4" />
-          <rect x="20" y="66" width="36" height="12" rx="4" fill="#ffd66b" stroke="#0d0620" strokeWidth="1.6" />
+          <rect width="76" height="110" rx="7" fill="#DFF7EA" stroke="#04100A" strokeWidth="3" />
+          <path d="M0 12h76M0 20h76M0 96h76" stroke="#04100A" strokeWidth="1.6" strokeDasharray="5 4" />
+          <path d="M38 44 l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#1F9E63" />
+          <rect x="20" y="66" width="36" height="12" rx="4" fill="#6EE7B7" stroke="#04100A" strokeWidth="1.6" />
         </g>
       ))}
       {/* strip flying out */}
-      <rect x="404" y="120" width="50" height="18" rx="5" fill="#ffd66b" stroke="#0d0620" strokeWidth="2.5" transform="rotate(-20 429 129)" />
-      <path d="M416 118q10-16 24-18" stroke="#a875ff" strokeWidth="2" fill="none" strokeDasharray="3 4" />
-      <text x="240" y="286" textAnchor="middle" fontSize="12" fill="#cfc3ef" fontFamily="Arial, sans-serif" letterSpacing="3">SEALED AT FULL STRENGTH</text>
+      <rect x="404" y="120" width="50" height="18" rx="5" fill="#6EE7B7" stroke="#04100A" strokeWidth="2.5" transform="rotate(-20 429 129)" />
+      <path d="M416 118q10-16 24-18" stroke="#6EE7B7" strokeWidth="2" fill="none" strokeDasharray="3 4" />
+      <text x="240" y="286" textAnchor="middle" fontSize="12" fill="#B9EBD0" fontFamily="Arial, sans-serif" letterSpacing="3">SEALED AT FULL STRENGTH</text>
     </svg>
   );
 }

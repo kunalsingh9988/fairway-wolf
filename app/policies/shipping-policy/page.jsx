@@ -1,4 +1,4 @@
-export const metadata = { title: "Shipping Policy — Fairy Wolf" };
+export const metadata = { title: "Shipping Policy — Fairway Wolf" };
 
 export default function ShippingPolicy() {
   return (
@@ -17,9 +17,9 @@ export default function ShippingPolicy() {
           <li>Alaska, Hawaii &amp; territories: 5–8 business days</li>
         </ul>
         <h2>TRACKING</h2>
-        <p>Every order includes tracking emailed to you when your strips leave the den.</p>
+        <p>Every order includes tracking emailed to you when your strips leave the clubhouse.</p>
         <h2>INTERNATIONAL</h2>
-        <p>We currently ship within the U.S. only. International dens are coming — join the newsletter to hear it first.</p>
+        <p>We currently ship within the U.S. only. International fairways are coming — join the newsletter to hear it first.</p>
       </section>
     </main>
   );

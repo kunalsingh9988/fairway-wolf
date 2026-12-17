@@ -38,7 +38,7 @@ export default function BuyBox({ product }) {
             <div><b>2 Packs</b><br /><small>60-day supply · one-time</small></div>
             <div className="p">$29.99<span>/pack</span><s>$79.98</s><span>$59.98</span></div>
           </div>
-          <div className="options__item" style={{ borderColor: "var(--gold)", borderWidth: 2.5 }}>
+          <div className="options__item" style={{ borderColor: "var(--mint)", borderWidth: 2.5 }}>
             <div><b>3 Packs</b><br /><small>90-day supply · subscription</small></div>
             <div className="p">$24.99<span>/pack</span><s>$119.97</s><span>$74.97</span></div>
           </div>
@@ -46,7 +46,7 @@ export default function BuyBox({ product }) {
       </details>
 
       <button className="btn btn--block" style={{ marginTop: 22 }} onClick={addToCart}>
-        {added ? "ADDED TO THE DEN ✓" : "ADD TO CART"} <ArrowIcon />
+        {added ? "ADDED TO YOUR BAG ✓" : "ADD TO CART"} <ArrowIcon />
       </button>
       <p className="pdp__hsa">
         HSA/FSA eligible with <b>Truemed</b>. <a href="/hsa-fsa">Learn more</a>
