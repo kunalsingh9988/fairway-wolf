@@ -8,7 +8,7 @@ const ALL = [
   ...reviews,
   { name: "Marcus T.", meta: "Verified Buyer", title: "LIVES IN THE BAG", body: "These are unreal. I keep a sleeve in the valuables pouch for every round. Dissolves fast, tastes great, actually works.", product: "fairway-focus-in-a-strip", stars: 5 },
   { name: "Priya K.", meta: "Verified Buyer · NY", title: "MY NEW NIGHTLY RITUAL", body: "Peel, strip, sleep. That's it. I've replaced three bottles on my nightstand with one tiny box — and I'm up for 6 AM tee times.", product: "19th-hole-sleep-in-a-strip", stars: 5 },
-  { name: "Jordan R.", meta: "Verified Buyer", title: "BEAT THE BACK-NINE FADE", body: "Half a coffee's worth of caffeine but somehow smoother. No jitters, no crash, no 15th-hole regret.", product: "first-tee-energy-in-a-strip", stars: 4 },
+  { name: "Jordan R.", meta: "Verified Buyer", title: "BEAT THE BACK-NINE FADE", body: "Half a coffee's worth of caffeine but somehow smoother. No jitters, no crash, no 15th-hole regret.", product: "energy-in-a-strip", stars: 4 },
   { name: "Elena V.", meta: "Verified Buyer · FL", title: "LEGS DON'T QUIT ANYMORE", body: "Walking 18 in July used to wreck me. One strip at the turn and I finish as strong as I start. My whole group is on it now.", product: "back-nine-recovery-in-a-strip", stars: 5 },
 ];
 

@@ -20,7 +20,7 @@ export default function Footer() {
         <div>
           <h4>SHOP</h4>
           <Link href="/shop">Round Kit</Link>
-          <Link href="/products/first-tee-energy-in-a-strip">Energy</Link>
+          <Link href="/products/energy-in-a-strip">Energy</Link>
           <Link href="/products/fairway-focus-in-a-strip">Focus</Link>
           <Link href="/products/back-nine-recovery-in-a-strip">Recovery</Link>
           <Link href="/products/19th-hole-sleep-in-a-strip">Sleep</Link>

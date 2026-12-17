@@ -24,7 +24,7 @@ export default function Home() {
             <span><CheckCirc size={15} /> Easy to carry</span>
             <span><CheckCirc size={15} /> Ingredients on each label</span>
           </div>
-          <Link href="/products/first-tee-energy-in-a-strip" className="btn">EXPLORE ENERGY <ArrowIcon /></Link>
+          <Link href="/products/energy-in-a-strip" className="btn">EXPLORE ENERGY <ArrowIcon /></Link>
           <button className="clinBadge">
             <Laurel />
             <p><b>2,400+ golf pros &amp; clinicians</b> share Fairway Wolf on <b>FrontrowMD</b> without compensation.</p>
@@ -295,7 +295,7 @@ export default function Home() {
             <div className="bundle__list">
               <div className="bundle__item">
                 <BIcon.bolt />
-                <div><b>30× FIRST TEE ENERGY STRIPS</b><p>A clean all-round lift with zero crash.</p></div>
+                <div><b>30× ENERGY STRIPS</b><p>A clean all-round lift with zero crash.</p></div>
               </div>
               <div className="bundle__item">
                 <BIcon.target />

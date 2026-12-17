@@ -6,7 +6,7 @@ Built with [Next.js](https://nextjs.org) (App Router). All artwork is hand-built
 
 ## Products
 
-- **First Tee Energy** — caffeine + L-theanine strips ("Your 6 AM Tee Shot")
+- **Energy** — caffeine + L-theanine strips ("Your 6 AM Tee Shot")
 - **Fairway Focus** — L-theanine + rhodiola strips
 - **Back Nine Recovery** — electrolyte + magnesium strips
 - **19th Hole Sleep** — melatonin + valerian strips

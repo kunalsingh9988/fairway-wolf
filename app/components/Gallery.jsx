@@ -12,7 +12,16 @@ export default function Gallery({ product }) {
     <div>
       <div className="gallery__main">
         <div className="gallery__slide">
-          <SlideArt kind={slides[i]} product={product} />
+          {slides[i].startsWith("img:") ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              className="gallery__img"
+              src={product.images[+slides[i].slice(4)]}
+              alt={`${product.name} — photo ${+slides[i].slice(4) + 1}`}
+            />
+          ) : (
+            <SlideArt kind={slides[i]} product={product} />
+          )}
         </div>
         <button className="gallery__nav gallery__nav--l" aria-label="Previous image" onClick={() => go(-1)}>
           <ChevL />
@@ -29,7 +38,12 @@ export default function Gallery({ product }) {
             aria-label={`View image ${j + 1}`}
             onClick={() => setI(j)}
           >
-            <SlideArt kind={k} product={product} />
+            {k.startsWith("img:") ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img className="gallery__img" src={product.images[+k.slice(4)]} alt="" />
+            ) : (
+              <SlideArt kind={k} product={product} />
+            )}
           </button>
         ))}
       </div>

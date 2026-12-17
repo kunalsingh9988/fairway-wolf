@@ -1,6 +1,12 @@
 /* Fairway Wolf product box — SVG art in the NuStrips box layout */
 export default function ProductBox({ product, shadow = true }) {
-  const { box, boxLight, name, heroWord, short, facts } = product;
+  const { box, boxLight, name, heroWord, short, facts, images } = product;
+  if (images?.length) {
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img className="pbox-img" src={images[0]} alt={`Fairway Wolf ${name} tin`} />
+    );
+  }
   const line1 = name.split(" ")[0];
   const line2 = name.split(" ").slice(1).join(" ") || "";
   const ings = facts

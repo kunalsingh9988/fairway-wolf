@@ -293,7 +293,7 @@ export function Avatar({ i = 0 }) {
 export function UgcArt({ i = 0 }) {
   const scenes = [
     { a: "#0D2115", b: "#1F7A46", moon: true, label: "BACK NINE.", skin: "#f6c9a0", hair: "#12402A" },
-    { a: "#5E1F16", b: "#C4362A", moon: false, label: "FIRST TEE.", skin: "#e8b48a", hair: "#6EE7B7" },
+    { a: "#5E1F16", b: "#C4362A", moon: false, label: "ENERGY.", skin: "#e8b48a", hair: "#6EE7B7" },
     { a: "#0D2115", b: "#2e7a46", moon: false, label: "ONE STRIP.", skin: "#d89a6a", hair: "#0B1A12" },
     { a: "#123A28", b: "#1F7A46", moon: true, label: "PURE.", skin: "#f6c9a0", hair: "#1F7A46" },
     { a: "#16304B", b: "#1E4166", moon: false, label: "18 HOLES.", skin: "#e8b48a", hair: "#12402A" },

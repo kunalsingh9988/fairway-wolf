@@ -56,7 +56,7 @@ export default function Shop() {
               Tee-off energy, mid-round focus and recovery, deep sleep for the early tee. One kit for the whole loop.<sup>†</sup>
             </p>
             <div className="bundle__list">
-              <div className="bundle__item"><BIcon.bolt /><div><b>30× FIRST TEE ENERGY STRIPS</b><p>A clean all-round lift with zero crash.</p></div></div>
+              <div className="bundle__item"><BIcon.bolt /><div><b>30× ENERGY STRIPS</b><p>A clean all-round lift with zero crash.</p></div></div>
               <div className="bundle__item"><BIcon.target /><div><b>30× FAIRWAY FOCUS STRIPS</b><p>Steady nerves and sharp reads, minus the jitters.</p></div></div>
               <div className="bundle__item"><BIcon.moon /><div><b>30× 19TH HOLE SLEEP STRIPS</b><p>Fall asleep faster, stay asleep, wake up clear.</p></div></div>
             </div>
@@ -67,7 +67,7 @@ export default function Shop() {
               <span className="bundle__off">50% OFF</span>
             </div>
             <p className="bundle__then">Then $79.98/mo · PLUS Free Membership Gifts each month!</p>
-            <Link href="/products/first-tee-energy-in-a-strip" className="btn">GET THE STACK <ArrowIcon /></Link>
+            <Link href="/products/energy-in-a-strip" className="btn">GET THE STACK <ArrowIcon /></Link>
             <div className="bundle__perks"><span>FREE SHIPPING</span><span>60-DAY GUARANTEE</span><span>CANCEL ANYTIME</span></div>
           </div>
           <div className="bundle__art"><KitArt /></div>
