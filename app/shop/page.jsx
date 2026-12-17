@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { products, productOrder } from "@/lib/products";
 import ProductBox from "../components/ProductBox";
-import { Stars, ArrowIcon, KitArt, BIcon } from "../components/Icons";
+import { Stars, ArrowIcon, BIcon } from "../components/Icons";
 
 export const metadata = { title: "Shop Fairway Wolf — Energy, Focus, Recovery & Sleep Oral Strips" };
 
@@ -57,7 +57,7 @@ export default function Shop() {
             </p>
             <div className="bundle__list">
               <div className="bundle__item"><BIcon.bolt /><div><b>30× ENERGY STRIPS</b><p>A clean all-round lift with zero crash.</p></div></div>
-              <div className="bundle__item"><BIcon.target /><div><b>30× FAIRWAY FOCUS STRIPS</b><p>Steady nerves and sharp reads, minus the jitters.</p></div></div>
+              <div className="bundle__item"><BIcon.target /><div><b>30× FOCUS STRIPS</b><p>Steady nerves and sharp reads, minus the jitters.</p></div></div>
               <div className="bundle__item"><BIcon.moon /><div><b>30× 19TH HOLE SLEEP STRIPS</b><p>Fall asleep faster, stay asleep, wake up clear.</p></div></div>
             </div>
             <div className="bundle__price">
@@ -70,7 +70,10 @@ export default function Shop() {
             <Link href="/products/energy-in-a-strip" className="btn">GET THE STACK <ArrowIcon /></Link>
             <div className="bundle__perks"><span>FREE SHIPPING</span><span>60-DAY GUARANTEE</span><span>CANCEL ANYTIME</span></div>
           </div>
-          <div className="bundle__art"><KitArt /></div>
+          <div className="bundle__art">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/products/energy-stack.jpg" alt="Stacked Fairway Wolf tins with an oral strip packet" style={{ width: "100%", height: "100%", objectFit: "cover", borderRadius: 24, display: "block", minHeight: 420 }} />
+          </div>
         </div>
       </section>
     </main>

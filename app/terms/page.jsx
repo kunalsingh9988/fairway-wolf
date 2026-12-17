@@ -18,7 +18,7 @@ export default function Terms() {
         <h2>SUBSCRIPTIONS</h2>
         <p>Subscriptions renew automatically at the stated interval until cancelled. Cancel anytime from your account or by emailing hello@fairwaywolf.co — no retention maze.</p>
         <h2>INTELLECTUAL PROPERTY</h2>
-        <p>FAIRWAY WOLF®, IN A STRIP® and all site content are property of Fairway Wolf Inc. Don&apos;t copy the playbook without permission.</p>
+        <p>FAIRWAY WOLF and all site content are property of Fairway Wolf. Don&apos;t copy the playbook without permission.</p>
         <h2>LIMITATION OF LIABILITY</h2>
         <p>To the maximum extent permitted by law, Fairway Wolf Inc. is not liable for indirect or incidental damages arising from use of the site or products.</p>
         <h2>CONTACT</h2>

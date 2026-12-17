@@ -45,7 +45,7 @@ export default function Science() {
           <div>
             <p className="eyebrow" style={{ color: "var(--mint-deep)" }}>PATENTED TECHNOLOGY</p>
             <h2 className="f-serif" style={{ fontSize: "clamp(38px,6vw,62px)", marginTop: 12, color: "var(--ink)" }}>
-              In a Strip™<br />Technology
+              Oral-Film<br />Technology
             </h2>
             <p style={{ marginTop: 16, fontSize: 16, lineHeight: 1.7, color: "#2E4A3A", maxWidth: 520 }}>
               Each paper-thin strip contains only active nutrients — no fillers, binders, or

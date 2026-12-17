@@ -6,8 +6,8 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer__brand">
         <div className="footer__word">
-          <LogoGlyph color="#6EE7B7" />
-          FairwayWolf<span style={{ fontSize: 16, verticalAlign: "super" }}>®</span>
+          <LogoGlyph />
+          FAIRWAY WOLF
         </div>
         <p className="footer__tag">Real Golf. Real Life.™</p>
         <div className="footer__mark">
@@ -21,7 +21,7 @@ export default function Footer() {
           <h4>SHOP</h4>
           <Link href="/shop">Round Kit</Link>
           <Link href="/products/energy-in-a-strip">Energy</Link>
-          <Link href="/products/fairway-focus-in-a-strip">Focus</Link>
+          <Link href="/products/focus-in-a-strip">Focus</Link>
           <Link href="/products/back-nine-recovery-in-a-strip">Recovery</Link>
           <Link href="/products/19th-hole-sleep-in-a-strip">Sleep</Link>
         </div>
@@ -52,7 +52,7 @@ export default function Footer() {
       <div className="footer__legal">
         <p>†These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.</p>
         <p>*HSA/FSA eligibility is for qualified customers. Tax savings vary. Fairway Wolf is a demo brand experience.</p>
-        <p>FAIRWAY WOLF®, IN A STRIP®, and the Fairway Wolf logo are trademarks of Fairway Wolf Inc. Protected by issued U.S. and international patents. All rights reserved.</p>
+        <p>FAIRWAY WOLF and the Fairway Wolf logo are trademarks of Fairway Wolf. These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
       </div>
 
       <div className="footer__bar">

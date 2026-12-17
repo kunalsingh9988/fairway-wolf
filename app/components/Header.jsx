@@ -101,7 +101,7 @@ export default function Header() {
         </div>
         <Link href="/" className="header__logo" aria-label="Fairway Wolf home">
           <LogoGlyph />
-          <span>FAIRWAY WOLF<span className="reg">®</span></span>
+          <span>FAIRWAY WOLF</span>
         </Link>
         <div className="header__side">
           <Link href="/account" className="header__btn" aria-label="Account" style={{ padding: "0 6px" }}>
@@ -134,8 +134,8 @@ export default function Header() {
               <CloseIcon />
             </button>
             <Link href="/" className="header__logo" style={{ color: "var(--white)" }}>
-              <LogoGlyph color="#6EE7B7" />
-              <span>FAIRWAY WOLF<span className="reg">®</span></span>
+              <LogoGlyph />
+              <span>FAIRWAY WOLF</span>
             </Link>
             <button className="header__btn" aria-label="Open cart" onClick={() => { setMenu(false); setCart(true); }}>
               <CartIcon />
@@ -150,7 +150,7 @@ export default function Header() {
                     <span className="menu-prod__name">
                       {p.name}
                       <br />
-                      IN A STRIP®
+                      {p.nameAccent}
                     </span>
                     <span className="menu-prod__tag" style={{ display: "block" }}>{p.menuTag}</span>
                   </span>
@@ -212,7 +212,7 @@ export default function Header() {
                       <ProductBox product={p} shadow={false} />
                     </div>
                     <div>
-                      <div className="cart-item__name">{p.name} IN A STRIP®</div>
+                      <div className="cart-item__name">{p.name} {p.nameAccent}</div>
                       <div className="cart-item__meta">
                         3-Pack · 90-day supply · Qty {it.qty}
                       </div>

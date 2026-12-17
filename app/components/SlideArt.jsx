@@ -95,7 +95,7 @@ export default function SlideArt({ kind, product: p }) {
               <text x="478" y={y + 30} fontSize="12" fontFamily="Arial" fontWeight="800" fill="#0B1A12">{l}</text>
             </g>
           ))}
-          <text x="70" y="70" fontSize="16" fontFamily="Arial Black" fontWeight="900" fill="#0B1A12" letterSpacing="2">IN A STRIP™ TECHNOLOGY</text>
+          <text x="70" y="70" fontSize="16" fontFamily="Arial Black" fontWeight="900" fill="#0B1A12" letterSpacing="2">ORAL-FILM TECHNOLOGY</text>
         </svg>
       );
     case "pack":
@@ -124,7 +124,7 @@ export default function SlideArt({ kind, product: p }) {
           ))}
           <rect x="230" y="330" width="140" height="180" rx="12" fill={box} stroke="#07130C" strokeWidth="4" />
           <text x="300" y="390" textAnchor="middle" fontSize="19" fill="#fff" fontFamily="Arial Black" fontWeight="900">{p.short.toUpperCase()}</text>
-          <text x="300" y="420" textAnchor="middle" fontSize="13" fill="#fff" fontFamily="Arial">IN A STRIP®</text>
+          <text x="300" y="420" textAnchor="middle" fontSize="13" fill="#fff" fontFamily="Arial">ORAL STRIPS</text>
           <rect x="272" y="290" width="56" height="20" rx="5" fill="#6EE7B7" stroke="#07130C" strokeWidth="2.5" transform="rotate(-10 300 300)" />
           <text x="300" y="560" textAnchor="middle" fontSize="16" fill="#DFF7EA" fontFamily="Georgia" fontStyle="italic">Your nightly ritual</text>
         </svg>
@@ -156,7 +156,7 @@ function ProductBoxInner({ p, scale = 1 }) {
         <path d="M17 25.5 L23.8 28.3 L17 31.1Z" fill={p.box} />
         <path d="M37.4 25.5 L30.6 28.3 L37.4 31.1Z" fill={p.box} />
       </g>
-      <text x="85" y="180" textAnchor="middle" fontSize="17" fill="#fff" fontFamily="Arial Black" fontWeight="900" textLength="128" lengthAdjust="spacingAndGlyphs">IN A STRIP®</text>
+      <text x="85" y="180" textAnchor="middle" fontSize="17" fill="#fff" fontFamily="Arial Black" fontWeight="900" textLength="128" lengthAdjust="spacingAndGlyphs">ORAL STRIPS</text>
       <circle cx="140" cy="100" r="13" fill="#6EE7B7" stroke="#07130C" strokeWidth="2" />
       <text x="140" y="104" textAnchor="middle" fontSize="9" fontWeight="800" fill="#07130C">30</text>
     </g>

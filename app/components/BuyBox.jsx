@@ -49,7 +49,7 @@ export default function BuyBox({ product }) {
         {added ? "ADDED TO YOUR BAG ✓" : "ADD TO CART"} <ArrowIcon />
       </button>
       <p className="pdp__hsa">
-        HSA/FSA eligible with <b>Truemed</b>. <a href="/hsa-fsa">Learn more</a>
+        HSA/FSA eligible. <a href="/hsa-fsa">Learn more</a>
       </p>
     </div>
   );

@@ -51,9 +51,9 @@ export default function ProductBox({ product, shadow = true }) {
       {/* supplement line */}
       <text x="20" y="126" fontSize="8" fill="#fff" fontFamily="Arial, sans-serif" opacity=".95">Vegan Dietary</text>
       <text x="20" y="136" fontSize="8" fill="#fff" fontFamily="Arial, sans-serif" opacity=".95">Supplement</text>
-      {/* IN A STRIP */}
+      {/* ORAL STRIPS */}
       <text x="93" y="196" textAnchor="middle" fontSize="26" fill="#fff" fontFamily="'Arial Black','Archivo Black',sans-serif" fontWeight="900" letterSpacing="0.5" textLength="142" lengthAdjust="spacingAndGlyphs">
-        IN A STRIP
+        ORAL STRIPS
       </text>
       <text x="162" y="182" fontSize="9" fill="#fff" fontFamily="Arial, sans-serif">®</text>
       {/* ingredients line */}

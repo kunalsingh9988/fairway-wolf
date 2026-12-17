@@ -17,17 +17,10 @@ export function WolfMark({ color = "currentColor" }) {
   );
 }
 
-export function LogoGlyph({ color = "currentColor" }) {
+export function LogoGlyph() {
   return (
-    <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      {/* FW monogram badge */}
-      <rect x="6" y="6" width="52" height="52" rx="8" fill="none" stroke={color} strokeWidth="4" />
-      <path d="M17 18 L17 46 L23 46 L23 36 L34 36 L34 30 L23 30 L23 24 L36 24 L36 18 Z" fill={color} />
-      <path d="M37 18 L41 46 L46 46 L48.5 28 L51 46 L56 46 L60 18 L54.5 18 L53 38 L50.5 18 L46.5 18 L44 38 L42.5 18 Z" fill={color} />
-      {/* flagstick notch */}
-      <path d="M6 32 h8" stroke={color} strokeWidth="3" />
-      <path d="M6 32 l-5 4 v-8 z" fill={color} />
-    </svg>
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src="/assets/fw-mark.png" alt="Fairway Wolf" className="logoglyph-img" />
   );
 }
 
@@ -342,7 +335,7 @@ export function StripLayers() {
           <line x1={368} y1={l.y + 17} x2={390} y2={l.y + 17} stroke="#0B1A12" strokeWidth="1.4" strokeDasharray="3 3" />
         </g>
       ))}
-      <text x="60" y="40" fontSize="12" fill="#0B1A12" fontFamily="Arial, sans-serif" fontWeight="800" letterSpacing="2">IN A STRIP™ TECHNOLOGY</text>
+      <text x="60" y="40" fontSize="12" fill="#0B1A12" fontFamily="Arial, sans-serif" fontWeight="800" letterSpacing="2">ORAL-FILM TECHNOLOGY</text>
     </svg>
   );
 }
@@ -496,14 +489,14 @@ function MiniBox({ main, label, sub }) {
     <g>
       <rect x="0" y="8" width="130" height="176" rx="10" fill={main} stroke="#07130C" strokeWidth="3" />
       <rect x="0" y="8" width="130" height="26" rx="10" fill="#000" opacity=".18" />
-      <text x="65" y="26" textAnchor="middle" fontSize="11" fill="#fff" fontFamily="Georgia, serif" fontWeight="700">FairwayWolf</text>
+      <text x="65" y="26" textAnchor="middle" fontSize="11" fill="#fff" fontFamily="Georgia, serif" fontWeight="700" textLength="112" lengthAdjust="spacingAndGlyphs">Fairway Wolf</text>
       <text x="65" y="66" textAnchor="middle" fontSize="21" fill="#fff" fontFamily="Arial Black, sans-serif" fontWeight="900" textLength="112" lengthAdjust="spacingAndGlyphs">{label}</text>
       <text x="65" y="90" textAnchor="middle" fontSize="21" fill="#fff" fontFamily="Arial Black, sans-serif" fontWeight="900" textLength="112" lengthAdjust="spacingAndGlyphs">{sub}</text>
       <g transform="translate(41,102) scale(0.75)">
         <path d="M9 7 L23 18 L41 18 L55 7 L59 33 L32 60 L5 33 Z" fill="#fff" opacity=".92" />
         <path d="M20 30 L28 33 L20 36 Z" fill={main} /><path d="M44 30 L36 33 L44 36 Z" fill={main} />
       </g>
-      <text x="65" y="168" textAnchor="middle" fontSize="12" fill="#fff" fontFamily="Arial, sans-serif" letterSpacing="1">IN A STRIP®</text>
+      <text x="65" y="168" textAnchor="middle" fontSize="12" fill="#fff" fontFamily="Arial, sans-serif" letterSpacing="1">ORAL STRIPS</text>
       <circle cx="112" cy="46" r="13" fill="#6EE7B7" stroke="#07130C" strokeWidth="2" />
       <text x="112" y="50" textAnchor="middle" fontSize="9" fontFamily="Arial, sans-serif" fontWeight="800" fill="#07130C">30</text>
     </g>

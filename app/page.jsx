@@ -3,8 +3,8 @@ import { products, productOrder, reviews } from "@/lib/products";
 import ProductBox from "./components/ProductBox";
 import HeroArt from "./components/HeroArt";
 import {
-  Stars, ArrowIcon, Laurel, WolfBand, CheckCirc, TIcon, Avatar,
-  VerifiedIcon, KitArt, LogoGlyph, BIcon,
+  Stars, ArrowIcon, CheckCirc, TIcon, Avatar,
+  VerifiedIcon, LogoGlyph, BIcon,
 } from "./components/Icons";
 
 export default function Home() {
@@ -18,7 +18,7 @@ export default function Home() {
             <Stars /> REAL GOLF. REAL LIFE.
           </p>
           <h1 className="h-big">POCKET-SIZED<br />SUPPLEMENTS<br />FOR GOLFERS.</h1>
-          <p className="hero__sub serif-i">Simple formats that fit your golf bag — and the rest of your day.</p>
+          <p className="hero__sub serif-i">Dissolvable oral strips built for the course — energy, focus, recovery and sleep in tins that ride in your bag.</p>
           <div className="hero__checks">
             <span><CheckCirc size={15} /> For golf days and days off</span>
             <span><CheckCirc size={15} /> Easy to carry</span>
@@ -26,8 +26,8 @@ export default function Home() {
           </div>
           <Link href="/products/energy-in-a-strip" className="btn">EXPLORE ENERGY <ArrowIcon /></Link>
           <button className="clinBadge">
-            <Laurel />
-            <p><b>2,400+ golf pros &amp; clinicians</b> share Fairway Wolf on <b>FrontrowMD</b> without compensation.</p>
+            <img src="/assets/fw-mark.png" alt="" style={{ width: 44, borderRadius: 9 }} />
+            <p><b>Golf-native nutrition.</b> Third-party tested &amp; made in FDA-registered facilities.</p>
           </button>
           <div style={{ position: "relative", width: "min(1060px, 100%)", marginTop: 8 }}>
             <div
@@ -60,7 +60,7 @@ export default function Home() {
           <TIcon.patent />
           <div>
             <div className="trust__k">PATENTED</div>
-            <div className="trust__v">IN A STRIP TECH</div>
+            <div className="trust__v">ORAL-FILM TECH</div>
             <div className="trust__s">U.S. Patent Pending</div>
           </div>
         </div>
@@ -90,14 +90,17 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ================= PRESS QUOTE ================= */}
+      {/* ================= BRAND LINE ================= */}
       <figure className="press">
-        <blockquote>&ldquo;The easiest supplement ritual in golf.&rdquo;</blockquote>
-        <figcaption>Par &amp; Pine</figcaption>
+        <blockquote>&ldquo;Built for the back nine — and every morning after.&rdquo;</blockquote>
+        <figcaption>THE FAIRWAY WOLF STANDARD</figcaption>
       </figure>
 
       {/* ================= WOLF BAND ================= */}
-      <div className="wolfband"><WolfBand /></div>
+      <div className="wolfband">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="wolfband-img" src="/assets/fairway-triumph.webp" alt="A Fairway Wolf golfer celebrating a winning putt" />
+      </div>
 
       {/* ================= PRODUCT CARDS ================= */}
       <section className="section" style={{ paddingBottom: 0 }}>
@@ -202,7 +205,10 @@ export default function Home() {
       {/* ================= CERTIFIED ================= */}
       <section className="section certified">
         <div style={{ maxWidth: 1150, margin: "0 auto" }}>
-          <div className="certified__art"><KitSealArt /></div>
+          <div className="certified__art">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/assets/fairway-energy-open-640.jpg" alt="An open Fairway Wolf tin of sealed oral strips" style={{ width: "100%", borderRadius: 22, display: "block" }} />
+          </div>
           <div className="section__head" style={{ marginBottom: 0 }}>
             <p className="eyebrow">CERTIFIABLY SAFE</p>
             <h2 className="h-big h-display">
@@ -269,15 +275,15 @@ export default function Home() {
 
       {/* ================= RETAIL ================= */}
       <section className="retail">
-        <p className="retail__label">NOW ROAMING AT</p>
+        <p className="retail__label">SHIPPED TO YOUR DOOR</p>
         <div className="retail__row">
-          <span className="retail__logo">CLUBHOUSE PRO SHOPS</span>
-          <span className="retail__logo">GREEN &amp; GRAIN</span>
-          <span className="retail__logo">TEEBOX SUPPLY</span>
-          <span className="retail__logo">PAR FIVE MARKET</span>
-          <span className="retail__logo">19TH HOLE GOODS</span>
+          <span className="retail__logo">FREE US SHIPPING $40+</span>
+          <span className="retail__logo">SHIPS IN 24 HRS</span>
+          <span className="retail__logo">60-DAY GUARANTEE</span>
+          <span className="retail__logo">SUBSCRIBE &amp; SAVE 38%</span>
+          <span className="retail__logo">CANCEL ANYTIME</span>
         </div>
-        <Link href="/store-locator" className="btn btn--white btn--sm">FIND US IN-STORE <ArrowIcon width={15} /></Link>
+        <Link href="/shop" className="btn btn--white btn--sm">START YOUR ORDER <ArrowIcon width={15} /></Link>
       </section>
 
       {/* ================= BUNDLE ================= */}
@@ -299,7 +305,7 @@ export default function Home() {
               </div>
               <div className="bundle__item">
                 <BIcon.target />
-                <div><b>30× FAIRWAY FOCUS STRIPS</b><p>Steady nerves and sharp reads, minus the jitters.</p></div>
+                <div><b>30× FOCUS STRIPS</b><p>Steady nerves and sharp reads, minus the jitters.</p></div>
               </div>
               <div className="bundle__item">
                 <BIcon.moon />
@@ -318,15 +324,18 @@ export default function Home() {
               <span>FREE SHIPPING</span><span>60-DAY GUARANTEE</span><span>CANCEL ANYTIME</span>
             </div>
           </div>
-          <div className="bundle__art"><KitArt /></div>
+          <div className="bundle__art">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/assets/fairway-celebration-mint.jpg" alt="The pack celebrating on the 18th green" style={{ width: "100%", height: "100%", objectFit: "cover", borderRadius: 24, display: "block", minHeight: 420 }} />
+          </div>
         </div>
       </section>
 
       {/* ================= STORY ================= */}
       <section className="story">
         <div className="story__word" style={{ display: "inline-flex", alignItems: "center", gap: 14 }}>
-          <LogoGlyph color="#DFF7EA" />
-          FairwayWolf
+          <LogoGlyph />
+          FAIRWAY WOLF
         </div>
         <p className="eyebrow story__label">OUR STORY</p>
         <h2 className="h-big">
@@ -334,39 +343,10 @@ export default function Home() {
           AGAINST &ldquo;PERFORMANCE&rdquo; DRINKS LOADED WITH SUGAR.
           AGAINST A GOLF AISLE THAT FORGOT THE REST OF YOUR DAY.
         </h2>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="story__photo" src="/assets/fairway-about-fourball-640.webp" alt="Four golfers walking the fairway at first light" />
         <p className="serif-i">Join the Pack. Play the Long Game.</p>
       </section>
     </main>
-  );
-}
-
-/* sealed-pouch art for certified section */
-function KitSealArt() {
-  return (
-    <svg viewBox="0 0 480 320" aria-hidden="true">
-      <rect width="480" height="320" fill="#0D2115" />
-      {[...Array(14)].map((_, i) => (
-        <circle key={i} cx={24 + i * 34} cy={26 + (i % 4) * 16} r="1.7" fill="#6EE7B7" opacity=".6" />
-      ))}
-      {/* conveyor-ish pills being rejected */}
-      <g opacity=".45">
-        <rect x="40" y="70" width="34" height="16" rx="8" fill="#5E7A69" transform="rotate(-18 57 78)" />
-        <rect x="60" y="120" width="34" height="16" rx="8" fill="#5E7A69" transform="rotate(24 77 128)" />
-        <rect x="36" y="180" width="34" height="16" rx="8" fill="#5E7A69" transform="rotate(-8 53 188)" />
-      </g>
-      {/* row of sealed pouches */}
-      {[150, 235, 320].map((x, i) => (
-        <g key={i} transform={`translate(${x},90) rotate(${(i - 1) * 7})`}>
-          <rect width="76" height="110" rx="7" fill="#DFF7EA" stroke="#04100A" strokeWidth="3" />
-          <path d="M0 12h76M0 20h76M0 96h76" stroke="#04100A" strokeWidth="1.6" strokeDasharray="5 4" />
-          <path d="M38 44 l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#1F9E63" />
-          <rect x="20" y="66" width="36" height="12" rx="4" fill="#6EE7B7" stroke="#04100A" strokeWidth="1.6" />
-        </g>
-      ))}
-      {/* strip flying out */}
-      <rect x="404" y="120" width="50" height="18" rx="5" fill="#6EE7B7" stroke="#04100A" strokeWidth="2.5" transform="rotate(-20 429 129)" />
-      <path d="M416 118q10-16 24-18" stroke="#6EE7B7" strokeWidth="2" fill="none" strokeDasharray="3 4" />
-      <text x="240" y="286" textAnchor="middle" fontSize="12" fill="#B9EBD0" fontFamily="Arial, sans-serif" letterSpacing="3">SEALED AT FULL STRENGTH</text>
-    </svg>
   );
 }

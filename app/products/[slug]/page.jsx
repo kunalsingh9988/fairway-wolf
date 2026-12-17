@@ -5,7 +5,7 @@ import Gallery from "../../components/Gallery";
 import BuyBox from "../../components/BuyBox";
 import ProductBox from "../../components/ProductBox";
 import {
-  Stars, Laurel, ArrowIcon, BIcon, UgcArt, IngArt, BadgeRing,
+  Stars, ArrowIcon, BIcon, UgcArt, IngArt, BadgeRing,
   StripLayers, Mascot, VerifiedIcon, PlayIcon,
 } from "../../components/Icons";
 
@@ -16,23 +16,23 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = products[slug];
-  return { title: `${p.name} In A Strip — Fairway Wolf` };
+  return { title: `${p.name} Oral Strips — Fairway Wolf` };
 }
 
 const MINI_FAQ = [
-  "IS THIS A JOKE?",
+  "HOW FAST DO THEY WORK?",
   "ARE STRIPS BETTER THAN PILLS?",
-  "HOW DO THEY WORK?",
+  "HOW DO I TAKE ONE?",
   "WHAT'S IN THEM?",
-  "ARE YOU SERIOUS?",
+  "WHEN SHOULD I TAKE IT?",
   "ARE THEY SAFE?",
   "WHAT IF THEY DON'T WORK FOR ME?",
 ];
 
 const PRESS = [
-  { logo: "PAR & PINE", quote: "“Like something out of a science fiction novel”" },
-  { logo: "THE MULLIGAN", quote: "“An incredibly easy way to take supplements on the course”" },
-  { logo: "FAIRWAY TIMES", quote: "“A revolution in golf nutrition technology”" },
+  { logo: "BUILT FOR GOLF", quote: "A tin sized for your scorecard pocket — not your kitchen counter." },
+  { logo: "30-SECOND RITUAL", quote: "Peel. Place. Dissolve. Faster than a practice swing." },
+  { logo: "LAB-VERIFIED", quote: "Third-party tested for purity and potency, every single batch." },
 ];
 
 const PDP_REVIEWS = [
@@ -52,9 +52,8 @@ export default async function ProductPage({ params }) {
       {/* ---------- top ---------- */}
       <div className="pdp__top">
         <div className="pdp__badge clinBadge clinBadge--card">
-          <span className="f-anton" style={{ fontSize: 34, color: "var(--p-bg)" }}>#1</span>
-          <Laurel />
-          <p><b>2,400+</b> golf pros &amp; clinicians share Fairway Wolf on <b>FrontrowMD.</b> <u>Learn more</u></p>
+          <img src="/assets/fw-mark.png" alt="" style={{ width: 44, borderRadius: 9 }} />
+          <p><b>Golf-native nutrition.</b> Third-party tested &amp; made in FDA-registered facilities.</p>
         </div>
         <div className="pdp__grid">
           <Gallery product={p} />
@@ -63,7 +62,7 @@ export default async function ProductPage({ params }) {
             <h1 className="h-big">
               {p.name}
               <br />
-              IN A STRIP<span className="reg">®</span>
+              {p.nameAccent}
             </h1>
             <p className="pdp__pack">{p.pack}</p>
             <p className="pdp__flavor">{p.flavor}</p>
@@ -98,7 +97,6 @@ export default async function ProductPage({ params }) {
             <div key={i}>
               <div className="presslogos__logo">{x.logo}</div>
               <blockquote>{x.quote}</blockquote>
-              <Stars className="stars--ink" />
             </div>
           ))}
         </div>
@@ -110,7 +108,7 @@ export default async function ProductPage({ params }) {
           {[0, 1].map((k) => (
             <div className="marquee__set" key={k}>
               {Array.from({ length: 6 }).map((_, i) => (
-                <span key={i}>PATENTED <i>⚡</i> IN A STRIP TECH <i>⚡</i></span>
+                <span key={i}>PATENTED <i>⚡</i> ORAL-FILM TECH <i>⚡</i></span>
               ))}
             </div>
           ))}
@@ -135,8 +133,8 @@ export default async function ProductPage({ params }) {
             <ProductBox product={p} />
           </div>
           <div className="clinBadge" style={{ margin: "0 auto", maxWidth: 420 }}>
-            <Laurel />
-            <p><b>2,400+ golf pros &amp; clinicians</b> share Fairway Wolf on <b>FrontrowMD</b> without compensation. <u>Learn more</u></p>
+            <img src="/assets/fw-mark.png" alt="" style={{ width: 44, borderRadius: 9 }} />
+            <p><b>Third-party tested.</b> Formulated for golfers in FDA-registered facilities — no shortcuts, no fillers.</p>
           </div>
         </div>
       </section>
@@ -225,7 +223,7 @@ export default async function ProductPage({ params }) {
             <thead>
               <tr>
                 <th></th>
-                <th className="brand">FairwayWolf</th>
+                <th className="brand">Fairway Wolf</th>
                 <th>Gummies</th>
                 <th>Pills</th>
               </tr>
@@ -246,8 +244,8 @@ export default async function ProductPage({ params }) {
 
       {/* ---------- newsletter ---------- */}
       <section className="white-zone pad-section news">
-        <p style={{ fontWeight: 600 }}>Over 2,000,000 Fairway Wolf strips sold</p>
-        <h2 style={{ color: p.accentDark, marginTop: 10 }}>Join 60,000+ Golfers</h2>
+        <p style={{ fontWeight: 600 }}>Every tin. 30 sealed strips. Zero drama.</p>
+        <h2 style={{ color: p.accentDark, marginTop: 10 }}>Join the Pack</h2>
         <p style={{ marginTop: 8 }}>Subscribe for your discount + exclusive offers.</p>
         <div className="news__form">
           <input type="email" placeholder="your@email.com" aria-label="Email" />
@@ -274,7 +272,7 @@ export default async function ProductPage({ params }) {
           <p style={{ fontWeight: 700 }}>Vegan Pullulan Base</p>
           <div style={{ margin: "20px auto 0", maxWidth: 520, width: "100%" }}><StripLayers /></div>
           <p style={{ fontSize: 14.5, lineHeight: 1.7, fontWeight: 600, textAlign: "left", marginTop: 16 }}>
-            Each paper-thin strip uses our patented In a Strip technology, contains only
+            Each paper-thin strip uses our patented oral-film technology, contains only
             active nutrients without fillers, binders, or added sugars and delivers
             precise doses of clinically validated natural ingredients directly to
             your body.<sup>†</sup>
@@ -420,18 +418,18 @@ export default async function ProductPage({ params }) {
 
 function miniFaqAnswer(q) {
   switch (q) {
-    case "IS THIS A JOKE?":
-      return "No — the only joke is how long you spent swallowing pills. Fairway Wolf strips are real, patented oral film technology used in medicine for decades.";
+    case "HOW FAST DO THEY WORK?":
+      return "Oral-film strips absorb through your oral mucosa straight into the bloodstream — most golfers feel a difference in 5–15 minutes, not the 30+ pills take.";
     case "ARE STRIPS BETTER THAN PILLS?":
-      return "Strips absorb through your oral mucosa straight into the bloodstream — up to 5x faster than pills or gummies that have to survive digestion.";
-    case "HOW DO THEY WORK?":
-      return "Peel the pouch, place the strip on your tongue, and it dissolves in ~30 seconds. No water, no swallowing, no waiting.";
+      return "For the course, yes — no water, no swallowing, no sugar, and a measured dose in every strip. Your whole round's worth fits in a tin smaller than your scorecard.";
+    case "HOW DO I TAKE ONE?":
+      return "Peel the packet, place the strip on your tongue, and it dissolves in ~30 seconds. That's the whole ritual — mid-swing friendly.";
     case "WHAT'S IN THEM?":
       return "Only the active nutrients on the label — natural flavors, a vegan pullulan base, zero added sugar, zero fillers or binders.";
-    case "ARE YOU SERIOUS?":
-      return "Dead serious. US FDA-registered manufacturing, NSF certified cGMP facility, and every batch is third-party lab tested.";
+    case "WHEN SHOULD I TAKE IT?":
+      return "Energy: before the round or at the 2 PM slump. Focus: on the first tee or before a big shot. Recovery: at the turn. Sleep: 20–30 minutes before bed.";
     case "ARE THEY SAFE?":
-      return "Yes — clinically studied ingredients at precise doses, made in a certified facility. If you're pregnant, nursing or on medication, check with your clinician first.";
+      return "Clinically studied ingredients at precise doses, made in FDA-registered, cGMP facilities and third-party lab tested. If you're pregnant, nursing or on medication, check with your clinician first.";
     default:
       return "Then we refund you — every order is covered by our 60-day money-back guarantee. No forms, no drama, no return shipping.";
   }
